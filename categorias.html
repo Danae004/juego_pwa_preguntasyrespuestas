@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Categorías - QuizRush</title>
+  <meta name="theme-color" content="#4a90e2"/>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+</head>
+<body>
+
+  <div class="container">
+    <h2>Elige una categoría</h2>
+
+    <div class="cat-list">
+      <button class="btn" onclick="seleccionarCategoria('problemas')">Problemas de Estudiantes</button>
+      <button class="btn" onclick="seleccionarCategoria('saludMental')">Salud Mental</button>
+      <button class="btn" onclick="seleccionarCategoria('adicciones')">Adicciones</button>
+      <button class="btn" onclick="seleccionarCategoria('emociones')">Emociones</button>
+    </div>
+
+    <button onclick="window.location.href = 'index.html'" class="btn btn-back">← Volver</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

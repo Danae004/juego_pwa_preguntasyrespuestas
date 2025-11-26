@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego - QuizRush</title>
+  <meta name="theme-color" content="#4a90e2"/>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+</head>
+<body>
+
+  <div class="container">
+    <h2 id="pregunta"></h2>
+
+    <div id="respuestas" class="respuestas"></div>
+
+    <p class="puntaje-text">Puntaje total: <span id="puntaje">0</span></p>
+
+    <button onclick="nuevaPregunta()" class="btn btn-siguiente">Siguiente</button>
+    <button onclick="window.location.href = 'categorias.html'" class="btn btn-back">Salir</button>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
